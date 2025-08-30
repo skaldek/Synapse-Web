@@ -1,0 +1,43 @@
+---
+import "../styles/colors.css"
+
+interface Props {
+    heading: string
+    description: string
+}
+
+const {heading, description} = Astro.props;
+---
+
+<article>
+    <h3>{heading}</h3>
+    <p>{description}</p>
+</article>
+
+<style>
+    article {
+        width: fit-content;
+        background-color: var(--background2);
+        padding: 16px;
+        margin: 8px;
+        border-radius: 16px;
+        border: solid 2px rgb(50, 50, 90);
+        transition: all 200ms;
+        box-shadow: 4px 2px 16px 1px var(--shadow);
+    }
+
+    article:hover {
+        border: solid 2px rgb(80, 80, 140);
+        box-shadow: 4px 2px 16px 4px var(--shadow2);
+        transform: translateY(-2px);
+        //transform: scale(102%);
+    }
+
+    h3 {
+
+    }
+
+    p {
+        color: darkgrey;
+    }
+</style>

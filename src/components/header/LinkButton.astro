@@ -1,0 +1,38 @@
+---
+interface Props {
+    text: string
+    href: string
+}
+
+const {text, href} = Astro.props
+---
+
+<a href={href}>{text}</a>
+<!--<div>-->
+<!--    <a href={href}>{text}</a>-->
+<!--    <a href={href}>{text}</a>-->
+<!--</div>-->
+<style>
+    a {
+        text-decoration: none;
+        margin: 0 16px 0 16px;
+        color: white;
+        transition: all 200ms;
+        font-weight: 500;
+        font-size: large;
+    }
+
+    a:hover {
+        color: lightgray;
+    }
+
+    //a:hover div {
+    //    display: block;
+    //}
+    //
+    //div {
+    //    display: none;
+    //    position: absolute;
+    //}
+
+</style>

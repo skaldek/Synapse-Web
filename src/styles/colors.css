@@ -1,0 +1,35 @@
+:root {
+    --primaryAccent: #bf80ff;
+    --primaryAccentLight: #cc99ff;
+    --primaryAccent2: #7928ca;
+    --primaryAccent3: #6B3FA0;
+    --primaryAccent4: #5D3FD3;
+    --primaryAccent5: #7B5BE6;
+    --primaryAccent6: #8864FF;
+    --primaryAccent7: #5B8BE6;
+    --primaryAccent8: #64A0FF;
+    --primaryAccent9: #CCAEFF;
+    --primaryAccent10: #D5BFFF;
+    --background: rgb(7, 9, 18);
+    --background2: rgb(13, 15, 24);
+    --shadow: rgb(26, 30, 48);
+    --shadow2: rgb(36, 40, 58);
+    --gold: #FFC700;
+    --primaryPurple: #A162F7;
+}
+
+/*Primary Purple: #A162F7 (Vibrant, good contrast on both light/dark)*/
+
+/*Darker Purple: #7644C2 (For accents, hover states)*/
+
+/*Complementary Blue: #33A1FF (For call-to-action buttons or feature highlights)*/
+
+/*Light Background: #F8F9FA (A very light gray, easier on the eyes than pure white)*/
+
+/*Dark Background: #121218 (A soft black, not as harsh as rgb(7, 9, 18))*/
+
+/*The Synapse Bridge: An abstract 'S' shape formed by two flowing lines that meet and spark in the middle. One line is your primary purple (#A162F7), the other a vibrant gold (#FFC700) to represent speed and quality. The spark is where they connect.*/
+
+/*                                                                                                                                                                                       Geometric Precision: A stylized letter 'A' (for AetherWerk) or 'S' (for Synapse) constructed from sharp, interconnected geometric shapes, like a circuit board trace. The primary lines are dark purple, with thin, glowing blue lines (#33A1FF) running through them, representing the data streams.*/
+
+/*The Nexus Core: A central hexagon (representing the secure core) with two different dynamic "comet trails" wrapping around it and shooting off. One trail is purple (UDP stream), the other is blue (TCP stream). This conveys motion, security, and duality.*/

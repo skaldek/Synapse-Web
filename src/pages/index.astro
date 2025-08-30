@@ -1,0 +1,68 @@
+---
+import Layout from '../layouts/Layout.astro';
+import FeatureBox from "../components/FeatureBox.astro"
+import Header from "../components/header/Header.astro";
+import Footer from "../components/Footer.astro";
+import "../styles/global.css"
+import GradientSpan from "../components/GradientSpan.astro";
+---
+
+<Layout>
+    <main>
+        <section>
+            <article class="first">
+                <!--<h1>Remote Desktop App<br>for Professionals</h1>-->
+                <h1>Удаленный рабочий стол<br>для Профессионалов</h1>
+                <!--<p>Superior Image Clarity, Minimal Latency, USB Passthrough and more.</p>-->
+                <p>Превышающая чёткость изображения, Минимальные задержки, трансляция USB и много другого.</p>
+            </article>
+            <article>
+                <GradientSpan text="Wow it is so fast"/>
+                <GradientSpan text="Wow it is so fast"/>
+                <GradientSpan text="Wow it is so fast"/>
+                <GradientSpan text="Wow it is so fast"/>
+
+                <h2>⚡ Performance Engineered</h2>
+                <p>
+                    Our custom protocol dynamically switches between optimized codecs on the fly. Direct P2P connections
+                    ensure the lowest possible latency, making it feel like you're there.
+                </p>
+            </article>
+            <h2>Encryption and security</h2>
+            <p>
+                Everything is encrypted
+            </p>
+            <h2>🖥️ Full Peripherals Passthrough</h2>
+            <p>Plug in your USB drive, camera, or even a debugger locally, and use it instantly on the remote computer.
+                Essential for PCB engineers and creatives.
+            </p>
+        </section>
+        <section style="display: flex">
+            <FeatureBox heading="Our Cool Feature" description="Why our cool feature is superior"/>
+            <FeatureBox heading="Our Cool Feature" description="Why our cool feature is superior"/>
+        </section>
+    </main>
+</Layout>
+
+<style>
+    main {
+        margin: 16px;
+    }
+
+    .first {
+        text-align: center;
+        margin-top: 128px;
+    }
+
+    .first p {
+        font-family: Inter, sans-serif;
+        color: darkgrey;
+        font-size: large;
+        font-weight: 300;
+    }
+
+    h1 {
+        font-family: Obviously, sans-serif;
+        font-size: xxx-large;
+    }
+</style>

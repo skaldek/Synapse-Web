@@ -1,0 +1,32 @@
+---
+import Logo from "./Logo.astro"
+import LinkButton from "./LinkButton.astro";
+import DownloadButton from "./DownloadButton.astro";
+---
+
+<header>
+    <Logo/>
+    <nav>
+        <LinkButton text="Продукты" href=""/>
+        <LinkButton text="Решения" href=""/>
+        <LinkButton text="Цены" href=""/>
+        <LinkButton text="Документация" href=""/>
+        <LinkButton text="Войти" href=""/>
+        <DownloadButton text="Скачать"/>
+    </nav>
+</header>
+
+<style>
+    header {
+        //background-color: rgba(20, 40, 60, 50%);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 24px;
+    }
+
+    nav {
+        //height: fit-content;
+        //background-color: red;
+    }
+</style>

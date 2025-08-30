@@ -1,0 +1,36 @@
+---
+import {getRelativeLocaleUrl} from "astro:i18n"
+
+// interface Props {
+//     text: string;
+// }
+//
+// const {text} = Astro.props
+
+const downloadUrl = getRelativeLocaleUrl("ru", "download")
+---
+
+<a href={downloadUrl}><span>Скачать</span></a>
+
+<style>
+    a {
+        text-decoration: none;
+        background-color: white;
+        border-radius: 20px;
+        margin: 8px;
+        padding: 12px 32px 12px 32px;
+        transition: all 200ms;
+
+        &:hover {
+            background-color: lightgray;
+        }
+    }
+
+    span {
+        color: transparent;
+        background: linear-gradient(to bottom right, orangered, mediumpurple);
+        background-clip: text;
+        transition: all 200ms;
+        font-size: large;
+    }
+</style>
