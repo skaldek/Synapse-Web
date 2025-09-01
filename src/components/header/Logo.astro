@@ -1,14 +1,15 @@
 ---
-import Logo2 from "../../assets/Logo2.png"
+import {Image} from "astro:assets"
+import Logo2 from "../../assets/Logo2.webp"
 ---
 
-<div>
-    <img src={Logo2.src} alt="" width="40"/>
+<a href="/">
+    <Image src={Logo2} alt="" width="40" loading="eager"/>
     <span>Synapse</span>
-</div>
+</a>
 
 <style>
-    div {
+    a {
         display: flex;
         align-items: center;
         font-size: x-large;
@@ -18,5 +19,7 @@ import Logo2 from "../../assets/Logo2.png"
 
     span {
         margin-left: 12px;
+        text-decoration: none;
+        color: white;
     }
 </style>

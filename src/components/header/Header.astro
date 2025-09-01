@@ -2,6 +2,12 @@
 import Logo from "./Logo.astro"
 import LinkButton from "./LinkButton.astro";
 import DownloadButton from "./DownloadButton.astro";
+
+interface Props {
+    hideDownload?: boolean;
+}
+
+const {hideDownload = false} = Astro.props;
 ---
 
 <header>
@@ -10,23 +16,22 @@ import DownloadButton from "./DownloadButton.astro";
         <LinkButton text="Продукты" href=""/>
         <LinkButton text="Решения" href=""/>
         <LinkButton text="Цены" href=""/>
-        <LinkButton text="Документация" href=""/>
+        <LinkButton text="Документация" href="/docs"/>
         <LinkButton text="Войти" href=""/>
-        <DownloadButton text="Скачать"/>
+        <DownloadButton hide={hideDownload}/>
     </nav>
 </header>
 
 <style>
     header {
-        //background-color: rgba(20, 40, 60, 50%);
         display: flex;
         justify-content: space-between;
         align-items: center;
         padding: 24px;
     }
 
-    nav {
-        //height: fit-content;
-        //background-color: red;
-    }
+    //nav {
+    //    height: fit-content;
+    //    background-color: red;
+    //}
 </style>

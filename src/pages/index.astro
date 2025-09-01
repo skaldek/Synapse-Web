@@ -8,20 +8,18 @@ import GradientSpan from "../components/GradientSpan.astro";
 ---
 
 <Layout>
+    <Header/>
     <main>
         <section>
             <article class="first">
                 <!--<h1>Remote Desktop App<br>for Professionals</h1>-->
                 <h1>Удаленный рабочий стол<br>для Профессионалов</h1>
                 <!--<p>Superior Image Clarity, Minimal Latency, USB Passthrough and more.</p>-->
-                <p>Превышающая чёткость изображения, Минимальные задержки, трансляция USB и много другого.</p>
+                <p>Превышающая чёткость изображения, Минимальные задержки, трансляция USB.</p>
+                <div class="preview"></div>
             </article>
             <article>
                 <GradientSpan text="Wow it is so fast"/>
-                <GradientSpan text="Wow it is so fast"/>
-                <GradientSpan text="Wow it is so fast"/>
-                <GradientSpan text="Wow it is so fast"/>
-
                 <h2>⚡ Performance Engineered</h2>
                 <p>
                     Our custom protocol dynamically switches between optimized codecs on the fly. Direct P2P connections
@@ -42,16 +40,34 @@ import GradientSpan from "../components/GradientSpan.astro";
             <FeatureBox heading="Our Cool Feature" description="Why our cool feature is superior"/>
         </section>
     </main>
+    <Footer/>
 </Layout>
 
 <style>
+    @keyframes slideInFromLeft {
+        0% {
+            transform: translateY(2%);
+            opacity: 0;
+            filter: blur(8px);
+        }
+        100% {
+            transform: translateY(0);
+            opacity: 100%;
+            filter: blur(0);
+        }
+    }
+
     main {
         margin: 16px;
     }
 
     .first {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
         text-align: center;
         margin-top: 128px;
+        animation: 1s ease 0s 1 slideInFromLeft;
     }
 
     .first p {
@@ -64,5 +80,14 @@ import GradientSpan from "../components/GradientSpan.astro";
     h1 {
         font-family: Obviously, sans-serif;
         font-size: xxx-large;
+    }
+
+    .preview {
+        width: 70%;
+        height: 512px;
+        background-color: dimgray;
+        margin: 64px;
+        border-radius: 32px;
+        box-shadow: 0 0 256px #8864FF;
     }
 </style>
