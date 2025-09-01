@@ -5,9 +5,11 @@ import Header from "../components/header/Header.astro";
 import Footer from "../components/Footer.astro";
 import "../styles/global.css"
 import GradientSpan from "../components/GradientSpan.astro";
+import Background from "../assets/bg-dark.svg"
 ---
 
 <Layout>
+    <img src={Background.src} alt="" loading="eager" fetchpriority="high" class="background"/>
     <Header/>
     <main>
         <section>
@@ -80,6 +82,7 @@ import GradientSpan from "../components/GradientSpan.astro";
     h1 {
         font-family: Obviously, sans-serif;
         font-size: xxx-large;
+        margin: 8px;
     }
 
     .preview {
@@ -89,5 +92,14 @@ import GradientSpan from "../components/GradientSpan.astro";
         margin: 64px;
         border-radius: 32px;
         box-shadow: 0 0 256px #8864FF;
+    }
+
+    .background {
+        position: absolute;
+        z-index: -1;
+        //top: 0;
+        //left: 0;
+        height: 100%;
+        width: 100%;
     }
 </style>

@@ -4,12 +4,13 @@ import Logo2 from "../../assets/Logo2.webp"
 ---
 
 <a href="/">
-    <Image src={Logo2} alt="" width="40" loading="eager"/>
+    <Image src={Logo2} alt="" width="40" fetchpriority="high" loading="eager"/>
     <span>Synapse</span>
 </a>
 
 <style>
     a {
+        text-decoration: none;
         display: flex;
         align-items: center;
         font-size: x-large;
@@ -19,7 +20,6 @@ import Logo2 from "../../assets/Logo2.webp"
 
     span {
         margin-left: 12px;
-        text-decoration: none;
         color: white;
     }
 </style>

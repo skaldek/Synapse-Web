@@ -18,7 +18,8 @@ const {hideDownload = false} = Astro.props;
         <LinkButton text="Цены" href=""/>
         <LinkButton text="Документация" href="/docs"/>
         <LinkButton text="Войти" href=""/>
-        <DownloadButton hide={hideDownload}/>
+        {!hideDownload && (
+                <DownloadButton/>)}
     </nav>
 </header>
 
@@ -29,9 +30,4 @@ const {hideDownload = false} = Astro.props;
         align-items: center;
         padding: 24px;
     }
-
-    //nav {
-    //    height: fit-content;
-    //    background-color: red;
-    //}
 </style>

@@ -1,16 +1,10 @@
 ---
 import {getRelativeLocaleUrl} from "astro:i18n"
 
-interface Props {
-    hide?: boolean;
-}
-
-const {hide= false} = Astro.props
-
 const downloadUrl = getRelativeLocaleUrl("ru", "download")
 ---
 
-<a href={downloadUrl} class:list={[{disable: hide}]}><span>Скачать</span></a>
+<a href={downloadUrl}><span>Скачать</span></a>
 
 <style>
 
