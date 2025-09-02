@@ -1,5 +1,6 @@
 import {defineConfig} from 'astro/config';
 import starlight from "@astrojs/starlight";
+import {visualizer} from "rollup-plugin-visualizer";
 
 export default defineConfig({
     site: "http://localhost:4321",
@@ -21,5 +22,14 @@ export default defineConfig({
                 en: "Synapse Docs"
             }
         })
-    ]
+    ],
+
+    vite: {
+        plugins: [
+            visualizer({
+                emitFile: true,
+                filename: "stats.html",
+            })
+        ]
+    }
 });

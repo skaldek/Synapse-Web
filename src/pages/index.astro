@@ -3,7 +3,6 @@ import Layout from '../layouts/Layout.astro';
 import FeatureBox from "../components/FeatureBox.astro"
 import Header from "../components/header/Header.astro";
 import Footer from "../components/Footer.astro";
-import "../styles/global.css"
 import GradientSpan from "../components/GradientSpan.astro";
 import Background from "../assets/bg-dark.svg"
 ---
@@ -14,10 +13,10 @@ import Background from "../assets/bg-dark.svg"
     <main>
         <section>
             <article class="first">
-                <!--<h1>Remote Desktop App<br>for Professionals</h1>-->
-                <h1>Удаленный рабочий стол<br>для Профессионалов</h1>
-                <!--<p>Superior Image Clarity, Minimal Latency, USB Passthrough and more.</p>-->
-                <p>Превышающая чёткость изображения, Минимальные задержки, трансляция USB.</p>
+                <!--<h1>Удаленный рабочий стол<br>для Профессионалов</h1>-->
+                <!--<p>Превышающая чёткость изображения, Минимальные задержки, трансляция USB.</p>-->
+                <h1>Test<br>for Test</h1>
+                <p>Ultra Test</p>
                 <div class="preview"></div>
             </article>
             <article>
@@ -46,7 +45,7 @@ import Background from "../assets/bg-dark.svg"
 </Layout>
 
 <style>
-    @keyframes slideInFromLeft {
+    @keyframes mainAppearance {
         0% {
             transform: translateY(2%);
             opacity: 0;
@@ -69,7 +68,7 @@ import Background from "../assets/bg-dark.svg"
         align-items: center;
         text-align: center;
         margin-top: 128px;
-        animation: 1s ease 0s 1 slideInFromLeft;
+        animation: 1s ease 0s 1 mainAppearance;
     }
 
     .first p {
@@ -94,12 +93,23 @@ import Background from "../assets/bg-dark.svg"
         box-shadow: 0 0 256px #8864FF;
     }
 
+    @keyframes backgroundAppearance {
+        0% {
+            opacity: 0;
+            filter: blur(8px);
+        }
+        100% {
+            opacity: 100%;
+            filter: blur(0);
+        }
+    }
+
     .background {
         position: absolute;
+        top: -100px;
         z-index: -1;
-        //top: 0;
-        //left: 0;
         height: 100%;
         width: 100%;
+        animation: 1s ease 0s 1 backgroundAppearance;
     }
 </style>

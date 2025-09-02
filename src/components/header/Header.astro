@@ -1,7 +1,8 @@
 ---
 import Logo from "./Logo.astro"
 import LinkButton from "./LinkButton.astro";
-import DownloadButton from "./DownloadButton.astro";
+import DownloadButton from "../DownloadButton.astro";
+import MobileNavBar from "./MobileNavBar.astro";
 
 interface Props {
     hideDownload?: boolean;
@@ -21,7 +22,28 @@ const {hideDownload = false} = Astro.props;
         {!hideDownload && (
                 <DownloadButton/>)}
     </nav>
+    <button id="layout-hor-vertNavButt">
+        <span/>
+        <span/>
+        <span/>
+    </button>
 </header>
+<MobileNavBar hideDownload={hideDownload}/>
+
+<script>
+    const button = document.getElementById("layout-hor-vertNavButt");
+    button?.addEventListener('click', () => {
+        if (button?.getAttribute("nav-open") == null) {
+            document.body.style.overflow = "hidden";
+            document.getElementById("vert-nav-bar")!.style.display = "block";
+            document.getElementById("layout-hor-vertNavButt")!.setAttribute("nav-open", "");
+        } else {
+            document.body.style.overflow = "visible";
+            document.getElementById("vert-nav-bar")!.style.display = "none";
+            document.getElementById("layout-hor-vertNavButt")!.removeAttribute("nav-open");
+        }
+    });
+</script>
 
 <style>
     header {
@@ -29,5 +51,74 @@ const {hideDownload = false} = Astro.props;
         justify-content: space-between;
         align-items: center;
         padding: 24px;
+    }
+
+    button {
+        display: none;
+    }
+
+    @media (max-width: 1024px) {
+        nav {
+            display: none;
+        }
+
+        #layout-hor-vertNavButt {
+            display: block;
+            background-color: transparent;
+            border: 0;
+            cursor: pointer;
+            height: 20px;
+            width: 30px;
+            outline: none;
+            position: absolute;
+            right: 48px;
+        }
+
+        #layout-hor-vertNavButt span {
+            background-color: white;
+            border-radius: 1px;
+            display: block;
+            height: 3px;
+            left: 0;
+            opacity: 1;
+            position: absolute;
+            transform: rotate(0deg);
+            transform-origin: left center;
+            transition: .25s ease-in-out;
+            width: 100%;
+        }
+
+        #layout-hor-vertNavButt[nav-open] {
+            position: fixed;
+        }
+
+        #layout-hor-vertNavButt span:nth-child(1) {
+            top: 0;
+        }
+
+        #layout-hor-vertNavButt span:nth-child(2) {
+            top: 8px;
+            width: 25px;
+        }
+
+        #layout-hor-vertNavButt span:nth-child(3) {
+            top: 16px;
+            width: 20px;
+        }
+
+        #layout-hor-vertNavButt[nav-open] span:nth-child(1) {
+            transform: rotate(45deg);
+            width: 30px;
+        }
+
+        #layout-hor-vertNavButt[nav-open] span:nth-child(2) {
+            opacity: 0;
+        }
+
+        #layout-hor-vertNavButt[nav-open] span:nth-child(3) {
+            top: 21px;
+            transform: rotate(-45deg);
+            width: 30px;
+        }
     }
 </style>

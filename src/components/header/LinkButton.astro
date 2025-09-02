@@ -8,10 +8,7 @@ const {text, href} = Astro.props
 ---
 
 <a href={href}>{text}</a>
-<!--<div>-->
-<!--    <a href={href}>{text}</a>-->
-<!--    <a href={href}>{text}</a>-->
-<!--</div>-->
+
 <style>
     a {
         text-decoration: none;
@@ -25,14 +22,4 @@ const {text, href} = Astro.props
     a:hover {
         color: lightgray;
     }
-
-    //a:hover div {
-    //    display: block;
-    //}
-    //
-    //div {
-    //    display: none;
-    //    position: absolute;
-    //}
-
 </style>

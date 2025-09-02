@@ -1,0 +1,40 @@
+---
+import DownloadButton from "../DownloadButton.astro";
+import LinkButton from "./LinkButton.astro";
+
+interface Props {
+    hideDownload: boolean;
+}
+
+const {hideDownload} = Astro.props;
+---
+
+<nav id="vert-nav-bar">
+    <LinkButton text="Продукты" href=""/>
+    <LinkButton text="Решения" href=""/>
+    <LinkButton text="Цены" href=""/>
+    <LinkButton text="Документация" href="/docs"/>
+    <LinkButton text="Войти" href=""/>
+    {!hideDownload && (
+            <DownloadButton/>)}
+</nav>
+
+<style>
+    nav {
+        display: none;
+        position: absolute;
+        background-color: rgba(10, 10, 40, 80%);
+        backdrop-filter: blur(16px);
+        height: 100%;
+        width: 100%;
+        padding: 16px;
+    }
+
+    nav :global(a) {
+        display: block;
+        width: fit-content;
+        margin: 28px;
+        font-size: x-large;
+        font-weight: bold;
+    }
+</style>

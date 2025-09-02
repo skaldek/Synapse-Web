@@ -15,5 +15,9 @@
 }
 
 :root {
-    --font: "Inter"
+    --font: "Inter";
+}
+
+.display-block {
+    display: block;
 }
