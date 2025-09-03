@@ -7,22 +7,13 @@ export default defineConfig({
     prefetch: {
         prefetchAll: true
     },
+    scopedStyleStrategy: "class",
     i18n: {
         locales: ["ru"],
         defaultLocale: "ru",
     },
 
-    integrations: [
-        starlight({
-            disable404Route: true,
-            routeMiddleware: "./src/starlightRouteMiddleware.ts",
-            defaultLocale: "ru",
-            title: {
-                ru: "Документация",
-                en: "Synapse Docs"
-            }
-        })
-    ],
+    integrations: [],
 
     vite: {
         plugins: [

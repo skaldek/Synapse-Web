@@ -20,6 +20,18 @@ const {hideDownload} = Astro.props;
 </nav>
 
 <style>
+
+    @keyframes navAppearance {
+        0% {
+            opacity: 0;
+            backdrop-filter: blur(0);
+        }
+
+        100% {
+            opacity: 100%;
+            backdrop-filter: blur(16px);
+        }
+    }
     nav {
         display: none;
         position: absolute;
@@ -28,6 +40,7 @@ const {hideDownload} = Astro.props;
         height: 100%;
         width: 100%;
         padding: 16px;
+        animation: 1s ease 0s 1 navAppearance;
     }
 
     nav :global(a) {
